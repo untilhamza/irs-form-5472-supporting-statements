@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 5472 - Federal Supporting Statements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .form-container {
+            background-color: white;
+            border: 2px solid black;
+            padding: 0;
+            margin-bottom: 30px;
+        }
+        
+        .form-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid black;
+            padding: 10px 15px;
+            background-color: #f9f9f9;
+        }
+        
+        .form-title {
+            font-weight: bold;
+            font-size: 18px;
+            text-align: center;
+            flex-grow: 1;
+        }
+        
+        .form-year {
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .company-info {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid black;
+            padding: 15px;
+        }
+        
+        .company-name {
+            font-weight: bold;
+            flex-grow: 1;
+        }
+        
+        .ein-section {
+            text-align: right;
+        }
+        
+        .form-section {
+            padding: 20px;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .statement-number {
+            background-color: #f0f0f0;
+            padding: 5px 10px;
+            border: 1px solid #999;
+        }
+        
+        .section-content {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .financial-info {
+            margin-top: 20px;
+        }
+        
+        .financial-item {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        input[type="text"], input[type="number"] {
+            border: none;
+            border-bottom: 1px solid #333;
+            background-color: transparent;
+            padding: 5px 0;
+            font-size: 14px;
+            min-width: 200px;
+        }
+        
+        input[type="text"]:focus, input[type="number"]:focus {
+            outline: none;
+            border-bottom: 2px solid #0066cc;
+            background-color: #f0f8ff;
+        }
+        
+        .form-description {
+            margin: 15px 0;
+            line-height: 1.5;
+        }
+        
+        .print-button {
+            background-color: #0066cc;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 20px 0;
+        }
+        
+        .print-button:hover {
+            background-color: #0052a3;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+                margin: 0;
+                padding: 0;
+            }
+            
+            .print-button {
+                display: none;
+            }
+            
+            .form-container {
+                margin: 0;
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button" onclick="window.print()">Print Form</button>
+
+    <!-- Statement 5X -->
+    <div class="form-container">
+        <div class="form-header">
+            <div class="form-title">FEDERAL SUPPORTING STATEMENTS</div>
+            <div class="form-year">2024 PG 01</div>
+        </div>
+        
+        <div class="company-info">
+            <div class="company-name">
+                <div>Name(s) as shown on return</div>
+                <input type="text" placeholder="Enter company name" style="min-width: 300px; margin-top: 10px;">
+            </div>
+            <div class="ein-section">
+                <div>EIN #</div>
+                <input type="text" placeholder="XX-XXXXXXX" style="min-width: 150px; margin-top: 10px;">
+            </div>
+        </div>
+        
+        <div class="form-section">
+            <div class="section-header">
+                <div>FORM 5472 - PAGE 2 - PART V</div>
+                <div class="statement-number">Statement 5X</div>
+            </div>
+            
+            <div class="form-description">
+                THE LLC IS A FOREIGN-OWNED DISREGARDED ENTITY. THE LLC IS NOT ENGAGED IN U.S. TRADE OR 
+                BUSINESS, AND THE LLC DOES NOT GENERATE ANY U.S. SOURCE OF INCOME THAT IS EFFECTIVELY 
+                CONNECTED WITH A U.S. TRADE OR BUSINESS. THE FORM 5472 IS FILED TO DISCLOSE THE CAPITAL 
+                CONTRIBUTION BETWEEN THE LLC AND SOLE MEMBER AND THE FORMATION COST OF THE LLC.
+            </div>
+            
+            <div class="financial-info">
+                <div class="financial-item">
+                    <span><strong>CAPITAL DISTRIBUTION:</strong></span>
+                    <span>$ <input type="number" placeholder="0" style="min-width: 100px;"></span>
+                </div>
+                <div class="financial-item">
+                    <span><strong>CAPITAL CONTRIBUTION:</strong></span>
+                    <span>$ <input type="number" placeholder="250" style="min-width: 100px;"></span>
+                </div>
+                <div class="financial-item">
+                    <span><strong>FORMATION COST:</strong></span>
+                    <span>$ <input type="number" placeholder="175" style="min-width: 100px;"></span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Statement 6X - Part VI -->
+        <div class="form-section">
+            <div class="section-header">
+                <div>FORM 5472 - PAGE 2 - PART VI</div>
+                <div class="statement-number">Statement 6X</div>
+            </div>
+            
+            <div class="section-content">
+                THE FOREIGN RELATED PARTY IS THE OWNER OF THE REPORTING CORPORATION.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Auto-fill matching company names and EIN numbers
+        document.addEventListener('input', function(e) {
+            if (e.target.type === 'text') {
+                const inputs = document.querySelectorAll('input[type="text"]');
+                const companyNameInputs = [];
+                const einInputs = [];
+                
+                inputs.forEach(input => {
+                    if (input.placeholder.includes('company name')) {
+                        companyNameInputs.push(input);
+                    } else if (input.placeholder.includes('XX-XXXXXXX')) {
+                        einInputs.push(input);
+                    }
+                });
+                
+                // Sync company names
+                if (e.target.placeholder.includes('company name')) {
+                    companyNameInputs.forEach(input => {
+                        if (input !== e.target) {
+                            input.value = e.target.value;
+                        }
+                    });
+                }
+                
+                // Sync EIN numbers
+                if (e.target.placeholder.includes('XX-XXXXXXX')) {
+                    einInputs.forEach(input => {
+                        if (input !== e.target) {
+                            input.value = e.target.value;
+                        }
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>
